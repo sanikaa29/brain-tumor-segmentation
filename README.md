@@ -63,15 +63,15 @@ ResUNet achieved the highest segmentation performance, while UNet++ produced sha
 ### Model Performance Comparison
 
 <p align="center">
-  <img src="images/model_comparison.png" width="700">
+  <img src="https://raw.githubusercontent.com/sanikaa29/brain-tumor-segmentation/main/results/model_comparison.png" width="700">
 </p>
 
 ---
 
-### Sample Segmentation Results
+### Segmentation Results
 
 <p align="center">
-  <img src="images/segmentation_results.png" width="900">
+  <img src="https://raw.githubusercontent.com/sanikaa29/brain-tumor-segmentation/main/results/segmentation-results.png" width="900">
 </p>
 
 ---
