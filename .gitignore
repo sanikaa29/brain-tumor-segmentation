@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# PyTorch model files
+*.pth
+*.pt
+
+# Dataset files
+dataset/images/
+dataset/masks/
+data/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Google Colab
+/content/
+
+# Matplotlib cache
+.matplotlib/
+
+# Kaggle download files
+*.zip
